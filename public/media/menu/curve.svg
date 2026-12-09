@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" fill="none">
+  <g transform="translate(36 28)">
+    <path d="M20 40 H120 A60 60 0 0 1 180 100 V140 H148 V108 A28 28 0 0 0 120 80 H20 Z" fill="#d7dee8"/>
+    <path d="M36 56 H112 A44 44 0 0 1 156 100 V124 H140 V104 A28 28 0 0 0 112 76 H36 Z" fill="#3a414b"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+data/inquiries.jsonl
+.env
+.env.local
+*.log
+.DS_Store
+
+# 工作区/临时产物
+.workbuddy
+.cursor
+.tmp*
+tsconfig.tsbuildinfo
+hero-check.png
+hero-final.png
